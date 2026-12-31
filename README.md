@@ -2,7 +2,7 @@
 
 Ma liste de cadeaux d'anniversaire, version goth : crânes en photocopie, étoiles cloutées et spirales rouges.
 
-**Voir le site :** https://TON-PSEUDO.github.io/anniv/
+**Voir le site :** https://antonintaquet23-hue.github.io/listeannivantox/
 
 ## Comment ça marche
 
@@ -14,9 +14,9 @@ Ma liste de cadeaux d'anniversaire, version goth : crânes en photocopie, étoil
 
 ## Mes tailles
 
-| Vêtements | Chaussures |
-| --- | --- |
-| M | 45 |
+| Vêtements | Jean | Chaussures |
+| --- | --- | --- |
+| M | 32 | 45 (44,5 pour les Nike) |
 
 ## Modifier le site
 
@@ -32,7 +32,7 @@ Tout est dans `index.html`.
 Un cadeau, c'est une ligne :
 
 ```js
-{id:'bougie',u:'Maison',nom:'Bougie Diptyque',texte:'Le parfum de ton choix.'},
+{id:'palo',u:'Goth',nom:'Palo santo',texte:'À brûler sans modération.'},
 ```
 
 Options à ajouter dans la ligne, si besoin :
@@ -41,6 +41,7 @@ Options à ajouter dans la ligne, si besoin :
 | --- | --- |
 | `prix:'35 €'` | Affiche le prix |
 | `lien:'https://…'` | Ajoute « Voir en boutique » |
+| `lienTexte:'Voir mon Pinterest'` | Change le texte du lien |
 | `image:'photo.jpg'` | Remplace le dessin par une photo, à déposer à côté de `index.html` |
 | `coeur:true` | Ajoute l'étiquette « Coup de cœur » |
 | `large:true` | Affiche une carte double |
